@@ -1,0 +1,99 @@
+Reseña 1:
+Producto: Auriculares Bluetooth XYZ
+Calificación: 4.5/5
+Comentario: Excelente calidad de sonido y buena duración de la batería. La conectividad es rápida y estable. Sin embargo, después de un uso prolongado pueden resultar algo incómodos.
+
+Reseña 2:
+Producto: Laptop ABC 2024
+Calificación: 4/5
+Comentario: Rendimiento sólido para tareas diarias y juegos livianos. La pantalla es nítida y los colores son vibrantes. Como desventaja, el ventilador puede ser algo ruidoso en cargas altas.
+
+Reseña 3:
+Producto: Smartphone DEF Pro
+Calificación: 5/5
+Comentario: Increíble cámara y duración de batería. El diseño es elegante y la interfaz es fluida. Totalmente recomendado.
+
+Reseña 4:
+Producto: Cafetera Automática GHI
+Calificación: 3.5/5
+Comentario: Hace un buen café y es fácil de usar. Sin embargo, el depósito de agua es algo pequeño y necesita recargarse con frecuencia.
+
+Reseña 5:
+Producto: Smartwatch JKL
+Calificación: 4.2/5
+Comentario: Muy útil para el seguimiento de actividad física y notificación de mensajes. La batería podría durar más, pero en general es una buena compra.
+
+Reseña 6:
+Producto: Teclado Mecánico MNO
+Calificación: 4.7/5
+Comentario: Excelente respuesta y retroiluminación personalizable. Un poco ruidoso para algunos entornos.
+
+Reseña 7:
+Producto: Monitor Curvo PQR
+Calificación: 4.8/5
+Comentario: Gran calidad de imagen y excelente fluidez. Ideal para juegos y diseño gráfico.
+
+Reseña 8:
+Producto: Auriculares Inalámbricos STU
+Calificación: 3.9/5
+Comentario: Buena calidad de sonido pero la conexión a veces se corta.
+
+Reseña 9:
+Producto: Silla Ergonómica VWX
+Calificación: 4.6/5
+Comentario: Muy cómoda para largas horas de trabajo. Ajustable y resistente.
+
+Reseña 10:
+Producto: Tableta Digitalizadora YZA
+Calificación: 4.3/5
+Comentario: Excelente para ilustradores y diseñadores. Buena sensibilidad, pero requiere configuración inicial.
+
+Reseña 11:
+Producto: Impresora Multifunción BCD
+Calificación: 4/5
+Comentario: Imprime rápido y con buena calidad, aunque los cartuchos son caros.
+
+Reseña 12:
+Producto: Disco Duro Externo EFG
+Calificación: 4.7/5
+Comentario: Gran capacidad de almacenamiento y velocidad de transferencia rápida.
+
+Reseña 13:
+Producto: Consola de Videojuegos HIJ
+Calificación: 5/5
+Comentario: Excelente rendimiento y amplia biblioteca de juegos.
+
+Reseña 14:
+Producto: Cámara de Seguridad KLM
+Calificación: 4.5/5
+Comentario: Imágenes claras y buen sistema de detección de movimiento.
+
+Reseña 15:
+Producto: Robot Aspirador NOP
+Calificación: 4.3/5
+Comentario: Ahorra mucho tiempo en la limpieza. Se atasca ocasionalmente.
+
+Reseña 16:
+Producto: Router WiFi QRS
+Calificación: 4.4/5
+Comentario: Buena cobertura y velocidad de conexión, pero la configuración inicial puede ser complicada.
+
+Reseña 17:
+Producto: Freidora de Aire TUV
+Calificación: 4.6/5
+Comentario: Cocina rápido y con menos grasa. Ideal para comidas saludables.
+
+Reseña 18:
+Producto: Lámpara LED XYZ
+Calificación: 4.2/5
+Comentario: Buena iluminación y consumo eficiente de energía.
+
+Reseña 19:
+Producto: Termo Inteligente ABC
+Calificación: 4.1/5
+Comentario: Mantiene la temperatura bien, pero la pantalla digital es algo frágil.
+
+Reseña 20:
+Producto: Cámara Deportiva DEF
+Calificación: 4.8/5
+Comentario: Excelente calidad de video y estabilización de imagen. Perfecta para deportes extremos.

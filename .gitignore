@@ -1,0 +1,19 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entorno virtual
+venv/
+env/
+ENV/
+
+# Archivos NLTK
+nltk_data/
+
+# Archivos generados
+*.csv
+*.png
+
+# Archivos del sistema
+.DS_Store
